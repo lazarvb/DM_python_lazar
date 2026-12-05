@@ -1,0 +1,27 @@
+[project]
+name = "dm-python-lazar"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "lazarvb", email = "lazar.van.berchem@chartes.psl.eu" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "requests>=2.34.2",
+    "seaborn>=0.13.2",
+    "tqdm>=4.70.1",
+]
+
+[project.scripts]
+dm-python-lazar = "dm_python_lazar:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
