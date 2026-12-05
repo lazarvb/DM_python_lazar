@@ -1,4 +1,6 @@
-### L'idée est d'avoir une structure agentique avec trois sous-agents et un agent coordinateur à la racine du projet, `AGENTS.md`.
+# Structure pour la phase agentique
+
+### L'idée est d'avoir une structure agentique avec trois sous-agents et un agent coordinateur à la racine du projet, `AGENTS.md`
 
 - Le premier est l'agent `scrapeur.toml`. Celui-ci a pour tâche de produire un script python permettant d'accéder au site [pokemondb.net/pokedex](https://pokemondb.net/pokedex) et de scraper tous les Pokémons, d'une manière comparable à ce que l'on a fait au cours de ce DM. Pour cela, cet agent `scrapeur.toml` pourra s'appuyer sur une skill `scraping.md` qui listera les fonctions `bs4` à utiliser. Il produira donc un script python `script_scraping.py`, en respectant certaines consignes (par exemple, le fait d'attendre toujours deux secondes avant une nouvelle requête). Ce script python permettra ainsi de récupérer un `pokedex.csv` des Pokémons, comme nous l'avons fait dans ce DM.
 - Le second est l'agent `data.toml` qui sera chargé de la manipulation de données pour ajouter aux données la question des couleurs notamment, avec une skill `data_manipulation.md`. Ici aussi cet agent devra écrire un script python, `script_data.py`, pour faire ce travail. Celui-ci permettra d'obtenir un nouveau `pokedex_full.csv`, plus complet.
